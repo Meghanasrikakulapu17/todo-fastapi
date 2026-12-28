@@ -1,0 +1,6 @@
+fastapi[standard]
+sqlmodel
+sqlalchemy
+pymysql
+cryptography
+python-dotenv
